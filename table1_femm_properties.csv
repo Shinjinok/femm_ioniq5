@@ -1,0 +1,18 @@
+﻿구분,항목,설정값
+Problem Definition,Frequency (Hz),0
+Problem Definition,Length Units,Millimeters
+Problem Definition,Problem Type,Planar
+Problem Definition,Depth (mm),153
+Material: Magnet,Relative permeability (μ_r),1
+Material: Magnet,Conductivity (MS/m),0.667
+Material: Magnet,Coercivity H_c (A/m),1130000
+Material: Wire,Relative permeability (μ_r),1
+Material: Wire,Conductivity (MS/m),58
+Material: Wire,Material Type,Magnet wire
+Material: Wire,Wire Diameter (mm),2.05
+Material: Steel,Relative permeability (μ_r),Nonlinear B-H curve (표 2)
+Material: Steel,Lamination thickness (mm),0.27
+Material: Steel,Fill factor,0.95
+Boundary Condition,SlidingAirGap,Anti-Periodic Air Gap
+Boundary Condition,ap1 ~ ap4,Anti-Periodic
+Boundary Condition,외경 경계 (A = 0),Prescribed A
