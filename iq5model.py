@@ -371,8 +371,8 @@ class iq5model:
         
         A = np.zeros((3, 3))
         A[0, 0],A[0, 1],A[0, 2] = -self.Rs/Ld  , we*Lq/Ld     , 0
-        A[1, 1],A[1, 2],A[1, 2] = -we*Ld/Lq    , -self.Rs/Lq  , 0
-        A[2, 2],A[2, 1],A[2, 0] =  0           , 0            , -self.Rs/L0
+        A[1, 0],A[1, 1],A[1, 2] = -we*Ld/Lq    , -self.Rs/Lq  , 0
+        A[2, 0],A[2, 1],A[2, 2] =  0           , 0            , -self.Rs/L0
         B = np.zeros((3, 3))
         B[0, 0],B[1, 1],B[2, 2] = 1/Ld, 1/Lq, 1/L0
         D = np.zeros((3, 1))
